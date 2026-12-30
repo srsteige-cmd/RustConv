@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = ["rust-core"]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = "symbols"
+opt-level = "z"

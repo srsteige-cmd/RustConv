@@ -1,0 +1,21 @@
+[package]
+name = "unit_converter_core"
+version = "0.1.0"
+edition = "2024"
+description = "Rust unit conversion core library with UniFFI bindings for Android"
+
+[lib]
+name = "unit_converter_core"
+crate-type = ["cdylib", "lib"]
+
+[[bin]]
+name = "uniffi-bindgen"
+path = "src/bin/uniffi-bindgen.rs"
+required-features = ["cli"]
+
+[features]
+cli = ["uniffi/cli"]
+
+[dependencies]
+thiserror = "2.0"
+uniffi = "0.29"

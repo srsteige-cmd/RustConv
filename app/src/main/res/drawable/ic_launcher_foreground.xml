@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Precision dial / Rust gear ring inside 66dp adaptive icon safe zone -->
+    <path
+        android:fillColor="#22031722"
+        android:pathData="M54,29.5A24.5,24.5 0 1,1 53.99,29.5Z"
+        android:strokeWidth="2.4"
+        android:strokeColor="#5987CFF9" />
+
+    <!-- 8 outer gear / gauge ticks around the dial -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,25.8L54,29.3M54,78.7L54,82.2M25.8,54L29.3,54M78.7,54L82.2,54M71.47,36.53L73.94,34.06M71.47,71.47L73.94,73.94M36.53,71.47L34.06,73.94M36.53,36.53L34.06,34.06"
+        android:strokeWidth="3.2"
+        android:strokeColor="#7A87CFF9"
+        android:strokeLineCap="round" />
+
+    <!-- Subtle drop shadow for conversion arrows -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38.5,47.3L68.5,47.3M61.5,40.3L69,47.3L61.5,54.3M69.5,64.3L39.5,64.3M46.5,57.3L39,64.3L46.5,71.3"
+        android:strokeWidth="5.2"
+        android:strokeColor="#38000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Top arrow (Source unit -> White) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38.5,45.5L68.5,45.5M61.5,38.5L69,45.5L61.5,52.5"
+        android:strokeWidth="5.0"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Bottom arrow (Converted target <- Rust Copper-Orange) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M69.5,62.5L39.5,62.5M46.5,55.5L39,62.5L46.5,69.5"
+        android:strokeWidth="5.0"
+        android:strokeColor="#FF8533"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
